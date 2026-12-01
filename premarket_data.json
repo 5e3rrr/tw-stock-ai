@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026/11/30 08:00:00",
+  "updated_at": "2026/12/01 08:00:00",
   "macro": {
     "DXY": {
-      "price": "104.01",
-      "change": "+0.34",
-      "change_pct": "+0.33%",
+      "price": "104.39",
+      "change": "+0.38",
+      "change_pct": "+0.37%",
       "is_up": true
     },
     "USD_TWD": {
-      "price": "32.92",
-      "change": "-0.27",
-      "change_pct": "-0.82%",
-      "is_up": false
+      "price": "32.99",
+      "change": "+0.07",
+      "change_pct": "+0.21%",
+      "is_up": true
     },
     "USD_CNH": {
       "price": "--",
@@ -20,51 +20,51 @@
       "is_up": false
     },
     "USD_KRW": {
-      "price": "1,343.53",
-      "change": "+0.56",
-      "change_pct": "+0.04%",
-      "is_up": true
+      "price": "1,331.47",
+      "change": "-12.06",
+      "change_pct": "-0.90%",
+      "is_up": false
     },
     "US10Y": {
-      "price": "4.94",
-      "change": "+0.09",
-      "change_pct": "+1.82%",
-      "is_up": true
+      "price": "4.92",
+      "change": "-0.01",
+      "change_pct": "-0.26%",
+      "is_up": false
     },
     "OIL": {
-      "price": "83.08",
-      "change": "-0.60",
-      "change_pct": "-0.72%",
+      "price": "82.40",
+      "change": "-0.68",
+      "change_pct": "-0.82%",
       "is_up": false
     },
     "DJI": {
-      "price": "50,774.94",
-      "change": "+591.99",
-      "change_pct": "+1.18%",
+      "price": "50,823.73",
+      "change": "+48.79",
+      "change_pct": "+0.10%",
       "is_up": true
     },
     "IXIC": {
-      "price": "24,129.50",
-      "change": "+543.70",
-      "change_pct": "+2.31%",
+      "price": "24,479.21",
+      "change": "+349.71",
+      "change_pct": "+1.45%",
       "is_up": true
     },
     "GSPC": {
-      "price": "7,297.49",
-      "change": "+114.71",
-      "change_pct": "+1.60%",
+      "price": "7,344.73",
+      "change": "+47.24",
+      "change_pct": "+0.65%",
       "is_up": true
     },
     "SOX": {
-      "price": "9,186.71",
-      "change": "+411.85",
-      "change_pct": "+4.69%",
+      "price": "9,438.71",
+      "change": "+252.00",
+      "change_pct": "+2.74%",
       "is_up": true
     },
     "TSM_ADR": {
-      "price": "353.34",
-      "change": "+11.00",
-      "change_pct": "+3.21%",
+      "price": "365.37",
+      "change": "+12.03",
+      "change_pct": "+3.40%",
       "is_up": true
     }
   },
@@ -73,8 +73,8 @@
     "foreign_oi_diff": "+1,250",
     "is_oi_up": true,
     "pc_ratio": "82.67%",
-    "max_support": "40,670.35 (月線)",
-    "max_pressure": "44,614.64 (近期壓力頸線)",
+    "max_support": "40,582.97 (月線)",
+    "max_pressure": "44,525.24 (近期壓力頸線)",
     "night_close": "47,085.00",
     "night_change": "+215.00",
     "is_night_up": true
@@ -116,10 +116,10 @@
       "pc_ratio_diff": "▼13.67%",
       "vix": "26.27",
       "vix_diff": "▼0.08",
-      "ma20": "40,670.35 (月線)",
-      "ma60": "45,052.41 (季線)",
+      "ma20": "40,582.97 (月線)",
+      "ma60": "44,962.60 (季線)",
       "support_line": "35,442.41 (近期支撐頸線)",
-      "pressure_line": "44,614.64 (近期壓力頸線)"
+      "pressure_line": "44,525.24 (近期壓力頸線)"
     },
     "night": {
       "night_close": "47,085.00",
@@ -130,7 +130,7 @@
   "settle": {
     "settle_date": "2026/12/02",
     "settle_type": "台指期【月結算】",
-    "countdown": "倒數 2 天",
+    "countdown": "倒數 1 天",
     "is_today": false
   },
   "focus_sectors": [
