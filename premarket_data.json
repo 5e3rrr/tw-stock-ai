@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026/12/04 08:00:00",
+  "updated_at": "2026/12/07 08:00:00",
   "macro": {
     "DXY": {
-      "price": "105.04",
-      "change": "+0.20",
-      "change_pct": "+0.19%",
-      "is_up": true
+      "price": "104.90",
+      "change": "-0.14",
+      "change_pct": "-0.13%",
+      "is_up": false
     },
     "USD_TWD": {
-      "price": "32.96",
-      "change": "+0.06",
-      "change_pct": "+0.19%",
-      "is_up": true
+      "price": "32.92",
+      "change": "-0.04",
+      "change_pct": "-0.14%",
+      "is_up": false
     },
     "USD_CNH": {
       "price": "--",
@@ -20,52 +20,52 @@
       "is_up": false
     },
     "USD_KRW": {
-      "price": "1,325.58",
-      "change": "-1.90",
-      "change_pct": "-0.14%",
+      "price": "1,316.39",
+      "change": "-9.19",
+      "change_pct": "-0.69%",
       "is_up": false
     },
     "US10Y": {
-      "price": "5.08",
-      "change": "+0.00",
-      "change_pct": "+0.00%",
-      "is_up": true
+      "price": "5.02",
+      "change": "-0.05",
+      "change_pct": "-1.06%",
+      "is_up": false
     },
     "OIL": {
-      "price": "84.36",
-      "change": "-2.63",
-      "change_pct": "-3.02%",
+      "price": "83.15",
+      "change": "-1.21",
+      "change_pct": "-1.43%",
       "is_up": false
     },
     "DJI": {
-      "price": "51,156.87",
-      "change": "-100.45",
-      "change_pct": "-0.20%",
+      "price": "50,760.79",
+      "change": "-396.08",
+      "change_pct": "-0.77%",
       "is_up": false
     },
     "IXIC": {
-      "price": "24,773.02",
-      "change": "+84.01",
-      "change_pct": "+0.34%",
-      "is_up": true
+      "price": "24,186.78",
+      "change": "-586.24",
+      "change_pct": "-2.37%",
+      "is_up": false
     },
     "GSPC": {
-      "price": "7,405.98",
-      "change": "+4.72",
-      "change_pct": "+0.06%",
-      "is_up": true
+      "price": "7,297.07",
+      "change": "-108.91",
+      "change_pct": "-1.47%",
+      "is_up": false
     },
     "SOX": {
-      "price": "10,002.29",
-      "change": "+375.49",
-      "change_pct": "+3.90%",
-      "is_up": true
+      "price": "9,362.48",
+      "change": "-639.81",
+      "change_pct": "-6.40%",
+      "is_up": false
     },
     "TSM_ADR": {
-      "price": "376.05",
-      "change": "+5.44",
-      "change_pct": "+1.47%",
-      "is_up": true
+      "price": "358.41",
+      "change": "-17.64",
+      "change_pct": "-4.69%",
+      "is_up": false
     }
   },
   "chips_summary": {
@@ -73,7 +73,7 @@
     "foreign_oi_diff": "+1,250",
     "is_oi_up": true,
     "pc_ratio": "82.67%",
-    "max_support": "40,584.64 (月線)",
+    "max_support": "40,462.79 (月線)",
     "max_pressure": "44,525.24 (近期壓力頸線)",
     "night_close": "47,085.00",
     "night_change": "+215.00",
@@ -116,8 +116,8 @@
       "pc_ratio_diff": "▼13.67%",
       "vix": "26.27",
       "vix_diff": "▼0.08",
-      "ma20": "40,584.64 (月線)",
-      "ma60": "44,724.02 (季線)",
+      "ma20": "40,462.79 (月線)",
+      "ma60": "44,588.99 (季線)",
       "support_line": "35,442.41 (近期支撐頸線)",
       "pressure_line": "44,525.24 (近期壓力頸線)"
     },
@@ -130,7 +130,7 @@
   "settle": {
     "settle_date": "2026/12/09",
     "settle_type": "台指期【月結算】",
-    "countdown": "倒數 5 天",
+    "countdown": "倒數 2 天",
     "is_today": false
   },
   "focus_sectors": [
@@ -167,5 +167,5 @@
       "impact": "高 (High)"
     }
   ],
-  "ai_brief": "美股回檔拖累夜盤收在 47,085 點。外資空單高達 32,450 口，搭配 P/C Ratio 82.67%，顯示籌碼偏空且避險情緒高漲。開盤將面臨沉重拋壓，技術面首要觀察月線 20MA 防守，若跌破則恐回測季線 60MA 尋求支撐。建議嚴格控制倉位、落實停損，切勿盲目搶反彈。"
+  "ai_brief": "美股走弱拖累台指夜盤收在47,085點，今日開盤將面臨嚴峻考驗。外資期貨空單仍高達32,450口，配合P/C Ratio下滑至82.67%，籌碼結構偏空。技術面嚴密監控月線20MA與季線60MA防守力道，若權值股棄守恐引發多頭連環停損。盤中切勿盲目抄底，控制部位為第一要務。"
 }
