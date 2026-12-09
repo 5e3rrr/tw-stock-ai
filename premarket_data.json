@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026/12/08 08:00:00",
+  "updated_at": "2026/12/09 08:00:00",
   "macro": {
     "DXY": {
-      "price": "104.64",
-      "change": "-0.26",
-      "change_pct": "-0.25%",
-      "is_up": false
+      "price": "104.74",
+      "change": "+0.10",
+      "change_pct": "+0.10%",
+      "is_up": true
     },
     "USD_TWD": {
-      "price": "33.04",
-      "change": "+0.12",
-      "change_pct": "+0.37%",
-      "is_up": true
+      "price": "32.96",
+      "change": "-0.07",
+      "change_pct": "-0.23%",
+      "is_up": false
     },
     "USD_CNH": {
       "price": "--",
@@ -20,51 +20,51 @@
       "is_up": false
     },
     "USD_KRW": {
-      "price": "1,315.91",
-      "change": "-0.48",
-      "change_pct": "-0.04%",
+      "price": "1,311.71",
+      "change": "-4.20",
+      "change_pct": "-0.32%",
       "is_up": false
     },
     "US10Y": {
       "price": "5.00",
-      "change": "-0.02",
-      "change_pct": "-0.36%",
-      "is_up": false
+      "change": "+0.00",
+      "change_pct": "+0.00%",
+      "is_up": true
     },
     "OIL": {
-      "price": "81.59",
-      "change": "-1.56",
-      "change_pct": "-1.88%",
-      "is_up": false
+      "price": "82.29",
+      "change": "+0.70",
+      "change_pct": "+0.86%",
+      "is_up": true
     },
     "DJI": {
-      "price": "50,420.61",
-      "change": "-340.18",
-      "change_pct": "-0.67%",
-      "is_up": false
+      "price": "50,738.80",
+      "change": "+318.19",
+      "change_pct": "+0.63%",
+      "is_up": true
     },
     "IXIC": {
-      "price": "23,826.04",
-      "change": "-360.74",
-      "change_pct": "-1.49%",
-      "is_up": false
+      "price": "24,026.11",
+      "change": "+200.07",
+      "change_pct": "+0.84%",
+      "is_up": true
     },
     "GSPC": {
-      "price": "7,222.54",
-      "change": "-74.53",
-      "change_pct": "-1.02%",
-      "is_up": false
+      "price": "7,257.08",
+      "change": "+34.54",
+      "change_pct": "+0.48%",
+      "is_up": true
     },
     "SOX": {
-      "price": "8,991.85",
-      "change": "-370.63",
-      "change_pct": "-3.96%",
+      "price": "8,933.82",
+      "change": "-58.03",
+      "change_pct": "-0.65%",
       "is_up": false
     },
     "TSM_ADR": {
-      "price": "340.80",
-      "change": "-17.61",
-      "change_pct": "-4.91%",
+      "price": "337.64",
+      "change": "-3.16",
+      "change_pct": "-0.93%",
       "is_up": false
     }
   },
@@ -73,7 +73,7 @@
     "foreign_oi_diff": "+1,250",
     "is_oi_up": true,
     "pc_ratio": "82.67%",
-    "max_support": "40,259.11 (月線)",
+    "max_support": "39,977.92 (月線)",
     "max_pressure": "44,525.24 (近期壓力頸線)",
     "night_close": "47,085.00",
     "night_change": "+215.00",
@@ -116,8 +116,8 @@
       "pc_ratio_diff": "▼13.67%",
       "vix": "26.27",
       "vix_diff": "▼0.08",
-      "ma20": "40,259.11 (月線)",
-      "ma60": "44,447.87 (季線)",
+      "ma20": "39,977.92 (月線)",
+      "ma60": "44,305.37 (季線)",
       "support_line": "35,442.41 (近期支撐頸線)",
       "pressure_line": "44,525.24 (近期壓力頸線)"
     },
@@ -130,23 +130,23 @@
   "settle": {
     "settle_date": "2026/12/09",
     "settle_type": "台指期【月結算】",
-    "countdown": "倒數 1 天",
-    "is_today": false
+    "countdown": "今日結算日",
+    "is_today": true
   },
   "focus_sectors": [
     {
-      "sector": "高殖利率與防禦型傳產",
-      "catalyst": "美股受通膨疑慮全面收黑，避險資金傾向回流高息防禦資產",
+      "sector": "高息防禦族群",
+      "catalyst": "避險資金回流",
       "tag": "防禦概念"
     },
     {
-      "sector": "塑化與能源原物料",
-      "catalyst": "國際油價飆升帶動原物料報價走強，利於上游族群表現",
-      "tag": "能源原物料"
+      "sector": "塑化能源",
+      "catalyst": "油價飆升利多",
+      "tag": "能源"
     },
     {
-      "sector": "半導體設備與先進封裝",
-      "catalyst": "費半指數重挫逾2%，權值電子股早盤承壓需觀察低檔支撐力道",
+      "sector": "半導體權值",
+      "catalyst": "費半重挫面臨測底",
       "tag": "半導體"
     }
   ],
@@ -167,5 +167,5 @@
       "impact": "高 (High)"
     }
   ],
-  "ai_brief": "昨夜美股受 PPI 通膨超預期與油價飆升影響全面收黑，台指夜盤在 47,085 點附近震盪收高。操作宜緊盯月線(20MA)與季線(60MA)等關鍵技術支撐防守力道。"
+  "ai_brief": "美股回檔拖累夜盤落至 47,085 點，台股開盤承壓。外資空單仍高達 32,450 口，配合 P/C Ratio 降至 82.67%，顯示市場情緒極度偏空，多方反攻力道受限。今日關鍵看月線（20MA）防守力道，若失守恐引發多頭停損，進一步回測季線（60MA）。操作上宜嚴格控管倉位、切勿盲目抄底，優先觀察權值股止跌訊號。"
 }
