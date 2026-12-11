@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026/12/10 08:00:00",
+  "updated_at": "2026/12/11 08:00:00",
   "macro": {
     "DXY": {
-      "price": "104.65",
-      "change": "-0.09",
-      "change_pct": "-0.09%",
-      "is_up": false
+      "price": "105.67",
+      "change": "+1.02",
+      "change_pct": "+0.97%",
+      "is_up": true
     },
     "USD_TWD": {
-      "price": "32.96",
-      "change": "-0.00",
-      "change_pct": "-0.01%",
-      "is_up": false
+      "price": "33.00",
+      "change": "+0.04",
+      "change_pct": "+0.12%",
+      "is_up": true
     },
     "USD_CNH": {
       "price": "--",
@@ -20,52 +20,52 @@
       "is_up": false
     },
     "USD_KRW": {
-      "price": "1,317.26",
-      "change": "+5.55",
-      "change_pct": "+0.42%",
-      "is_up": true
-    },
-    "US10Y": {
-      "price": "4.94",
-      "change": "-0.07",
-      "change_pct": "-1.34%",
-      "is_up": false
-    },
-    "OIL": {
-      "price": "82.01",
-      "change": "-0.28",
-      "change_pct": "-0.34%",
-      "is_up": false
-    },
-    "DJI": {
-      "price": "50,735.17",
-      "change": "-3.63",
+      "price": "1,317.10",
+      "change": "-0.16",
       "change_pct": "-0.01%",
       "is_up": false
     },
+    "US10Y": {
+      "price": "4.93",
+      "change": "-0.01",
+      "change_pct": "-0.16%",
+      "is_up": false
+    },
+    "OIL": {
+      "price": "81.91",
+      "change": "-0.10",
+      "change_pct": "-0.12%",
+      "is_up": false
+    },
+    "DJI": {
+      "price": "49,148.59",
+      "change": "-1586.58",
+      "change_pct": "-3.13%",
+      "is_up": false
+    },
     "IXIC": {
-      "price": "24,063.38",
-      "change": "+37.27",
-      "change_pct": "+0.16%",
-      "is_up": true
+      "price": "23,334.34",
+      "change": "-729.04",
+      "change_pct": "-3.03%",
+      "is_up": false
     },
     "GSPC": {
-      "price": "7,258.07",
-      "change": "+0.99",
-      "change_pct": "+0.01%",
-      "is_up": true
+      "price": "7,046.57",
+      "change": "-211.50",
+      "change_pct": "-2.91%",
+      "is_up": false
     },
     "SOX": {
-      "price": "9,228.14",
-      "change": "+294.32",
-      "change_pct": "+3.29%",
-      "is_up": true
+      "price": "8,794.95",
+      "change": "-433.19",
+      "change_pct": "-4.69%",
+      "is_up": false
     },
     "TSM_ADR": {
-      "price": "341.43",
-      "change": "+3.79",
-      "change_pct": "+1.12%",
-      "is_up": true
+      "price": "324.26",
+      "change": "-16.11",
+      "change_pct": "-4.73%",
+      "is_up": false
     }
   },
   "chips_summary": {
@@ -73,8 +73,8 @@
     "foreign_oi_diff": "+1,250",
     "is_oi_up": true,
     "pc_ratio": "82.67%",
-    "max_support": "39,767.33 (月線)",
-    "max_pressure": "44,489.48 (近期壓力頸線)",
+    "max_support": "39,424.29 (月線)",
+    "max_pressure": "43,512.42 (近期壓力頸線)",
     "night_close": "47,085.00",
     "night_change": "+215.00",
     "is_night_up": true
@@ -116,10 +116,10 @@
       "pc_ratio_diff": "▼13.67%",
       "vix": "26.27",
       "vix_diff": "▼0.08",
-      "ma20": "39,767.33 (月線)",
-      "ma60": "44,171.03 (季線)",
+      "ma20": "39,424.29 (月線)",
+      "ma60": "44,014.85 (季線)",
       "support_line": "35,442.41 (近期支撐頸線)",
-      "pressure_line": "44,489.48 (近期壓力頸線)"
+      "pressure_line": "43,512.42 (近期壓力頸線)"
     },
     "night": {
       "night_close": "47,085.00",
@@ -130,23 +130,23 @@
   "settle": {
     "settle_date": "2026/12/16",
     "settle_type": "台指期【月結算】",
-    "countdown": "倒數 6 天",
+    "countdown": "倒數 5 天",
     "is_today": false
   },
   "focus_sectors": [
     {
-      "sector": "高息防禦族群",
-      "catalyst": "避險資金回流",
+      "sector": "高殖利率與防禦型傳產",
+      "catalyst": "美股受通膨疑慮全面收黑，避險資金傾向回流高息防禦資產",
       "tag": "防禦概念"
     },
     {
-      "sector": "塑化能源",
-      "catalyst": "油價飆升利多",
-      "tag": "能源"
+      "sector": "塑化與能源原物料",
+      "catalyst": "國際油價飆升帶動原物料報價走強，利於上游族群表現",
+      "tag": "能源原物料"
     },
     {
-      "sector": "半導體權值",
-      "catalyst": "費半重挫面臨測底",
+      "sector": "半導體設備與先進封裝",
+      "catalyst": "費半指數重挫逾2%，權值電子股早盤承壓需觀察低檔支撐力道",
       "tag": "半導體"
     }
   ],
@@ -167,5 +167,5 @@
       "impact": "高 (High)"
     }
   ],
-  "ai_brief": "美股費半重挫引發科技股賣壓，台指夜盤震盪下探 47,085 點。籌碼面呈現強烈空頭警訊，外資淨空單高達 32,450 口，P/C Ratio 亦滑落至 82.67%，顯示避險與保值需求大增。今日重點觀察月線 20MA 防禦力道，若破位則需警惕回測季線 60MA。開盤務必嚴格執行停損降倉策略。"
+  "ai_brief": "昨夜美股受 PPI 通膨超預期與油價飆升影響全面收黑，台指夜盤在 47,085 點附近震盪收高。操作宜緊盯月線(20MA)與季線(60MA)等關鍵技術支撐防守力道。"
 }
