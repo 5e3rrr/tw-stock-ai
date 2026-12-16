@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/15 08:00:00",
+  "updated_at": "2026/12/16 08:00:00",
   "macro": {
     "DXY": {
       "price": "105.92",
@@ -8,9 +8,9 @@
       "is_up": true
     },
     "USD_TWD": {
-      "price": "33.04",
+      "price": "33.05",
       "change": "+0.01",
-      "change_pct": "+0.02%",
+      "change_pct": "+0.03%",
       "is_up": true
     },
     "USD_CNH": {
@@ -20,9 +20,9 @@
       "is_up": false
     },
     "USD_KRW": {
-      "price": "1,323.32",
-      "change": "-2.59",
-      "change_pct": "-0.20%",
+      "price": "1,323.24",
+      "change": "-0.08",
+      "change_pct": "-0.01%",
       "is_up": false
     },
     "US10Y": {
@@ -32,27 +32,27 @@
       "is_up": false
     },
     "OIL": {
-      "price": "77.52",
-      "change": "+0.32",
-      "change_pct": "+0.41%",
-      "is_up": true
+      "price": "76.08",
+      "change": "-1.44",
+      "change_pct": "-1.86%",
+      "is_up": false
     },
     "DJI": {
-      "price": "48,499.55",
-      "change": "-494.33",
-      "change_pct": "-1.01%",
+      "price": "nan",
+      "change": "nan",
+      "change_pct": "nan%",
       "is_up": false
     },
     "IXIC": {
-      "price": "23,308.75",
-      "change": "-279.21",
-      "change_pct": "-1.18%",
+      "price": "nan",
+      "change": "nan",
+      "change_pct": "nan%",
       "is_up": false
     },
     "GSPC": {
-      "price": "6,984.58",
-      "change": "-81.59",
-      "change_pct": "-1.15%",
+      "price": "nan",
+      "change": "nan",
+      "change_pct": "nan%",
       "is_up": false
     },
     "SOX": {
@@ -62,9 +62,9 @@
       "is_up": false
     },
     "TSM_ADR": {
-      "price": "323.20",
-      "change": "-7.77",
-      "change_pct": "-2.35%",
+      "price": "nan",
+      "change": "nan",
+      "change_pct": "nan%",
       "is_up": false
     }
   },
@@ -73,7 +73,7 @@
     "foreign_oi_diff": "+1,250",
     "is_oi_up": true,
     "pc_ratio": "82.67%",
-    "max_support": "39,223.70 (月線)",
+    "max_support": "39,062.42 (月線)",
     "max_pressure": "42,655.36 (近期壓力頸線)",
     "night_close": "47,085.00",
     "night_change": "+215.00",
@@ -116,9 +116,9 @@
       "pc_ratio_diff": "▼13.67%",
       "vix": "26.27",
       "vix_diff": "▼0.08",
-      "ma20": "39,223.70 (月線)",
-      "ma60": "43,867.62 (季線)",
-      "support_line": "35,442.41 (近期支撐頸線)",
+      "ma20": "39,062.42 (月線)",
+      "ma60": "43,723.53 (季線)",
+      "support_line": "34,847.88 (近期支撐頸線)",
       "pressure_line": "42,655.36 (近期壓力頸線)"
     },
     "night": {
@@ -130,8 +130,8 @@
   "settle": {
     "settle_date": "2026/12/16",
     "settle_type": "台指期【月結算】",
-    "countdown": "倒數 1 天",
-    "is_today": false
+    "countdown": "今日結算日",
+    "is_today": true
   },
   "focus_sectors": [
     {
