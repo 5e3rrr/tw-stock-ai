@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026/12/25 08:00:00",
+  "updated_at": "2026/12/28 08:00:00",
   "macro": {
     "DXY": {
-      "price": "106.06",
-      "change": "-0.31",
-      "change_pct": "-0.29%",
-      "is_up": false
+      "price": "106.30",
+      "change": "+0.24",
+      "change_pct": "+0.22%",
+      "is_up": true
     },
     "USD_TWD": {
       "price": "33.05",
@@ -33,9 +33,9 @@
     },
     "OIL": {
       "price": "80.93",
-      "change": "-0.36",
-      "change_pct": "-0.44%",
-      "is_up": false
+      "change": "+0.00",
+      "change_pct": "+0.00%",
+      "is_up": true
     },
     "DJI": {
       "price": "50,539.15",
@@ -73,7 +73,7 @@
     "foreign_oi_diff": "+1,250",
     "is_oi_up": true,
     "pc_ratio": "82.67%",
-    "max_support": "38,930.89 (月線)",
+    "max_support": "38,862.43 (月線)",
     "max_pressure": "42,655.36 (近期壓力頸線)",
     "night_close": "47,085.00",
     "night_change": "+215.00",
@@ -116,8 +116,8 @@
       "pc_ratio_diff": "▼13.67%",
       "vix": "26.27",
       "vix_diff": "▼0.08",
-      "ma20": "38,930.89 (月線)",
-      "ma60": "42,644.99 (季線)",
+      "ma20": "38,862.43 (月線)",
+      "ma60": "42,483.44 (季線)",
       "support_line": "34,847.88 (近期支撐頸線)",
       "pressure_line": "42,655.36 (近期壓力頸線)"
     },
@@ -130,7 +130,7 @@
   "settle": {
     "settle_date": "2026/12/30",
     "settle_type": "台指期【月結算】",
-    "countdown": "倒數 5 天",
+    "countdown": "倒數 2 天",
     "is_today": false
   },
   "focus_sectors": [
